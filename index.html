@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>bitemood – Homemade Milk &amp; Dark Chocolate, Guna</title>
+<meta name="claude:search" content="Website for bitemood, a small homemade chocolate brand from Guna, Madhya Pradesh. Shows a breakable chocolate bar, two flavours (milk and dark, 40 g bars), the brand story and an Instagram link. Dark cocoa and raspberry look, like a boutique chocolatier page.">
+<meta name="description" content="bitemood makes premium homemade milk, dark and dry fruit chocolate in Guna, Madhya Pradesh. 40 g bars. Launching 20 March 2027. Follow @bitemood.co on Instagram.">
+<meta property="og:title" content="bitemood – A Taste of Happiness">
+<meta property="og:description" content="Homemade milk and dark chocolate from Guna, Madhya Pradesh. Launching 20 March 2027.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Brand","name":"bitemood","slogan":"A Taste of Happiness","description":"Premium homemade milk and dark chocolate from Guna, Madhya Pradesh.","sameAs":["https://www.instagram.com/bitemood.co"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4E6EC;--ink:#2E1710;--card:#FFFFFF;--cocoa:#3B1F14;--ruby:#B3123F;--pista:#CFE0A8;--muted:#6B4B3F;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1D0F0A;--ink:#F6E7DD;--card:#2B1912;--muted:#C9A998}}
+:root[data-theme="dark"]{--bg:#1D0F0A;--ink:#F6E7DD;--card:#2B1912;--muted:#C9A998}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Bricolage Grotesque',Georgia,serif;line-height:1.05;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{background:var(--cocoa);color:#F6E7DD;padding:56px 0 64px}
+.brand{font-family:'Bricolage Grotesque',serif;font-weight:800;font-size:1.2rem;color:var(--pista)}
+.hero h1{font-size:clamp(2.4rem,9vw,4.8rem);font-weight:800;margin:28px 0 16px;max-width:12ch}
+.hero p{max-width:46ch;color:#E3C9B9;margin:0 0 28px}
+.btn{display:inline-block;background:var(--ruby);color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:999px}
+.btn:focus-visible,a:focus-visible,.sq:focus-visible{outline:3px solid var(--pista);outline-offset:3px}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:360px;margin-top:40px;padding:10px;background:#2A140C;border-radius:14px}
+.sq{aspect-ratio:1;border:0;border-radius:6px;background:linear-gradient(145deg,#6A3A25,#4A2616);box-shadow:inset 0 2px 0 #8A5337,inset 0 -3px 0 #2E170D;cursor:pointer;transition:transform .25s,opacity .25s}
+.sq.gone{transform:translateY(40px) rotate(8deg);opacity:0;pointer-events:none}
+.hint{font-size:.85rem;color:#C9A998;margin-top:10px}
+section{padding:64px 0}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);font-weight:800;margin-bottom:28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border-radius:18px;padding:26px 22px;border-top:8px solid var(--c)}
+.card h3{font-size:1.5rem;margin-bottom:6px}
+.card p{margin:0 0 14px;color:var(--muted)}
+.price{font-weight:600}
+.story{background:var(--pista);color:#2E1710}
+.story p{max-width:60ch;font-size:1.1rem;margin:0 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:12px}
+.facts div{background:#fff8;border-radius:12px;padding:10px 16px;font-weight:600}
+.order{text-align:center}
+.order p{color:var(--muted);margin:0 auto 24px;max-width:44ch}
+footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.sq{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">bitemood</div>
+    <h1>Small bites. Big feelings.</h1>
+    <p>Premium homemade milk and dark chocolate from Guna, Madhya Pradesh. Launching 20 March 2027.</p>
+    <a class="btn" href="https://www.instagram.com/bitemood.co" rel="noopener">Follow @bitemood.co</a>
+    <div class="bar" id="bar" aria-label="Chocolate bar"></div>
+    <div class="hint">Tap a square to break it off.</div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Three moods. One love.</h2>
+    <div class="grid">
+      <div class="card" style="--c:#8A5A3C"><h3>Milk chocolate</h3><p>Smooth, creamy and made for the moments when you want a little sweetness.</p><div class="price">40 g bar · Launching 20 March 2027</div></div>
+      <div class="card" style="--c:#3B1F14"><h3>Dark chocolate</h3><p>Deep cocoa character for a richer, more intense chocolate moment.</p><div class="price">40 g bar · Launching 20 March 2027</div></div>
+      <div class="card" style="--c:#B3123F"><h3>Dry fruit chocolate</h3><p>Chocolate bar topped with almonds, pistachios, coconut and dried raspberry.</p><div class="price">Launching 20 March 2027</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap">
+    <h2>Good chocolate. Good mood.</h2>
+    <p>bitemood is a new chocolate brand made with one simple thought: every bite should feel special. We’re starting small with milk and dark classics, a dry fruit special, and premium individual packaging.</p>
+    <div class="facts"><div>40 g bars</div><div>Milk + Dark + Dry fruit</div><div>Guna, MP</div></div>
+  </div>
+</section>
+
+<section class="order">
+  <div class="wrap">
+    <h2>Something sweet is coming.</h2>
+    <p>Follow us on Instagram for launch updates and to place your first order.</p>
+    <a class="btn" href="https://www.instagram.com/bitemood.co" rel="noopener">@bitemood.co on Instagram</a>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2027 bitemood · Premium homemade chocolate · Guna, Madhya Pradesh</div></footer>
+
+<script>
+var bar=document.getElementById('bar');
+for(var i=0;i<12;i++){var b=document.createElement('button');b.className='sq';b.setAttribute('aria-label','Break off a square');
+b.onclick=function(){this.classList.add('gone')};bar.appendChild(b);}
+</script>
+</body>
+</html>
